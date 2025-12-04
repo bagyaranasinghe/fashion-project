@@ -1,0 +1,10 @@
+family,model,ndcg@20,recall@20,mrr@20,coverage
+hybrid,blend:cf=0.60|cb=0.40|pop=0.00,0.0,0.0,0.0,1.0
+hybrid,blend:cf=0.60|cb=0.30|pop=0.10,0.0,0.0,0.0,1.0
+hybrid,blend:cf=0.50|cb=0.40|pop=0.10,0.0,0.0,0.0,1.0
+hybrid,blend_mmr:cf=0.60|cb=0.40|pop=0.00|mmr=0.20,0.0,0.0,0.0,1.0
+hybrid,blend_mmr:cf=0.60|cb=0.40|pop=0.00|mmr=0.30,0.0,0.0,0.0,1.0
+hybrid,blend_mmr:cf=0.60|cb=0.30|pop=0.10|mmr=0.20,0.0,0.0,0.0,1.0
+hybrid,blend_mmr:cf=0.60|cb=0.30|pop=0.10|mmr=0.30,0.0,0.0,0.0,1.0
+hybrid,blend_mmr:cf=0.50|cb=0.40|pop=0.10|mmr=0.20,0.0,0.0,0.0,1.0
+hybrid,blend_mmr:cf=0.50|cb=0.40|pop=0.10|mmr=0.30,0.0,0.0,0.0,1.0

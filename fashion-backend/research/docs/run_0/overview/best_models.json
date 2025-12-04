@@ -1,0 +1,18 @@
+{
+  "cf": "BPR",
+  "cb": "Hashing",
+  "hybrid_blend": "cf=0.60|cb=0.30|pop=0.10",
+  "hybrid_blend_metrics": {
+    "ndcg@20": 0.3940642414416032,
+    "recall@20": 0.9,
+    "mrr@20": 0.2648246606334842,
+    "coverage": 1.0
+  },
+  "hybrid_mmr": "cf=0.60|cb=0.30|pop=0.10|mmr=0.20",
+  "hybrid_mmr_metrics": {
+    "ndcg@20": 0.4614301916209489,
+    "recall@20": 0.9,
+    "mrr@20": 0.3379599567099567,
+    "coverage": 1.0
+  }
+}

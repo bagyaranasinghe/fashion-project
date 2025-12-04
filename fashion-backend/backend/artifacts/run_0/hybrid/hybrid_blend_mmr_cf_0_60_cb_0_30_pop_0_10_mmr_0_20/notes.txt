@@ -1,0 +1,2 @@
+Model: blend_mmr:cf=0.60|cb=0.30|pop=0.10|mmr=0.20
+Saved on 2025-11-14T19:06:36.204183+00:00

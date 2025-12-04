@@ -1,0 +1,17 @@
+family,model,ndcg@20,recall@20,mrr@20,coverage
+cf,ALS,0.0,0.0,0.0,0.0
+cf,BPR,0.0,0.0,0.0,1.0
+cb,TFIDF,0.0,0.0,0.0,1.0
+cb,Hashing,0.0,0.0,0.0,1.0
+cb,TFIDF_Weighted,0.0,0.0,0.0,1.0
+cb,TFIDF_Phrase,0.0,0.0,0.0,1.0
+cb,BM25,0.0,0.0,0.0,0.0
+hybrid,blend:cf=0.60|cb=0.40|pop=0.00,0.0,0.0,0.0,1.0
+hybrid,blend:cf=0.60|cb=0.30|pop=0.10,0.0,0.0,0.0,1.0
+hybrid,blend:cf=0.50|cb=0.40|pop=0.10,0.0,0.0,0.0,1.0
+hybrid,blend_mmr:cf=0.60|cb=0.40|pop=0.00|mmr=0.20,0.0,0.0,0.0,1.0
+hybrid,blend_mmr:cf=0.60|cb=0.40|pop=0.00|mmr=0.30,0.0,0.0,0.0,1.0
+hybrid,blend_mmr:cf=0.60|cb=0.30|pop=0.10|mmr=0.20,0.0,0.0,0.0,1.0
+hybrid,blend_mmr:cf=0.60|cb=0.30|pop=0.10|mmr=0.30,0.0,0.0,0.0,1.0
+hybrid,blend_mmr:cf=0.50|cb=0.40|pop=0.10|mmr=0.20,0.0,0.0,0.0,1.0
+hybrid,blend_mmr:cf=0.50|cb=0.40|pop=0.10|mmr=0.30,0.0,0.0,0.0,1.0

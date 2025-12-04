@@ -1,0 +1,135 @@
+{
+  "data": {
+    "root": "C:\\D\\Projects\\Others\\us\\fashion-backend\\backend\\train_input_r4dlgncq",
+    "num_users_train": 1,
+    "num_items_train": 7,
+    "num_interactions_train": 29,
+    "num_users_eval": 1
+  },
+  "metrics": {
+    "cf": {
+      "ALS": {
+        "ndcg@20": 0.0,
+        "recall@20": 0.0,
+        "mrr@20": 0.0,
+        "coverage": 0.0
+      },
+      "BPR": {
+        "ndcg@20": 0.0,
+        "recall@20": 0.0,
+        "mrr@20": 0.0,
+        "coverage": 1.0
+      }
+    },
+    "cb": {
+      "TFIDF": {
+        "ndcg@20": 0.0,
+        "recall@20": 0.0,
+        "mrr@20": 0.0,
+        "coverage": 1.0
+      },
+      "Hashing": {
+        "ndcg@20": 0.0,
+        "recall@20": 0.0,
+        "mrr@20": 0.0,
+        "coverage": 1.0
+      },
+      "TFIDF_Weighted": {
+        "ndcg@20": 0.0,
+        "recall@20": 0.0,
+        "mrr@20": 0.0,
+        "coverage": 1.0
+      },
+      "TFIDF_Phrase": {
+        "ndcg@20": 0.0,
+        "recall@20": 0.0,
+        "mrr@20": 0.0,
+        "coverage": 1.0
+      },
+      "BM25": {
+        "ndcg@20": 0.0,
+        "recall@20": 0.0,
+        "mrr@20": 0.0,
+        "coverage": 0.0
+      }
+    },
+    "hybrid": {
+      "blend": {
+        "cf=0.60|cb=0.40|pop=0.00": {
+          "ndcg@20": 0.0,
+          "recall@20": 0.0,
+          "mrr@20": 0.0,
+          "coverage": 1.0
+        },
+        "cf=0.60|cb=0.30|pop=0.10": {
+          "ndcg@20": 0.0,
+          "recall@20": 0.0,
+          "mrr@20": 0.0,
+          "coverage": 1.0
+        },
+        "cf=0.50|cb=0.40|pop=0.10": {
+          "ndcg@20": 0.0,
+          "recall@20": 0.0,
+          "mrr@20": 0.0,
+          "coverage": 1.0
+        }
+      },
+      "blend_mmr": {
+        "cf=0.60|cb=0.40|pop=0.00|mmr=0.20": {
+          "ndcg@20": 0.0,
+          "recall@20": 0.0,
+          "mrr@20": 0.0,
+          "coverage": 1.0
+        },
+        "cf=0.60|cb=0.40|pop=0.00|mmr=0.30": {
+          "ndcg@20": 0.0,
+          "recall@20": 0.0,
+          "mrr@20": 0.0,
+          "coverage": 1.0
+        },
+        "cf=0.60|cb=0.30|pop=0.10|mmr=0.20": {
+          "ndcg@20": 0.0,
+          "recall@20": 0.0,
+          "mrr@20": 0.0,
+          "coverage": 1.0
+        },
+        "cf=0.60|cb=0.30|pop=0.10|mmr=0.30": {
+          "ndcg@20": 0.0,
+          "recall@20": 0.0,
+          "mrr@20": 0.0,
+          "coverage": 1.0
+        },
+        "cf=0.50|cb=0.40|pop=0.10|mmr=0.20": {
+          "ndcg@20": 0.0,
+          "recall@20": 0.0,
+          "mrr@20": 0.0,
+          "coverage": 1.0
+        },
+        "cf=0.50|cb=0.40|pop=0.10|mmr=0.30": {
+          "ndcg@20": 0.0,
+          "recall@20": 0.0,
+          "mrr@20": 0.0,
+          "coverage": 1.0
+        }
+      }
+    }
+  },
+  "best_models": {
+    "cf": "ALS",
+    "cb": "TFIDF",
+    "hybrid_blend": "cf=0.60|cb=0.40|pop=0.00",
+    "hybrid_blend_metrics": {
+      "ndcg@20": 0.0,
+      "recall@20": 0.0,
+      "mrr@20": 0.0,
+      "coverage": 1.0
+    },
+    "hybrid_mmr": "cf=0.60|cb=0.40|pop=0.00|mmr=0.20",
+    "hybrid_mmr_metrics": {
+      "ndcg@20": 0.0,
+      "recall@20": 0.0,
+      "mrr@20": 0.0,
+      "coverage": 1.0
+    }
+  }
+}

@@ -1,0 +1,4 @@
+Best CF: ALS
+Best CB: TFIDF
+Best Hybrid: cf=0.60|cb=0.40|pop=0.00
+Best Hybrid (MMR): cf=0.60|cb=0.40|pop=0.00|mmr=0.20

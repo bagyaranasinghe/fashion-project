@@ -1,0 +1,18 @@
+{
+  "cf": "ALS",
+  "cb": "TFIDF",
+  "hybrid_blend": "cf=0.60|cb=0.40|pop=0.00",
+  "hybrid_blend_metrics": {
+    "ndcg@20": 0.0,
+    "recall@20": 0.0,
+    "mrr@20": 0.0,
+    "coverage": 1.0
+  },
+  "hybrid_mmr": "cf=0.60|cb=0.40|pop=0.00|mmr=0.20",
+  "hybrid_mmr_metrics": {
+    "ndcg@20": 0.0,
+    "recall@20": 0.0,
+    "mrr@20": 0.0,
+    "coverage": 1.0
+  }
+}

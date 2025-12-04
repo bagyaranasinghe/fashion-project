@@ -1,0 +1,4 @@
+Best CF: BPR
+Best CB: Hashing
+Best Hybrid: cf=0.60|cb=0.30|pop=0.10
+Best Hybrid (MMR): cf=0.60|cb=0.30|pop=0.10|mmr=0.20

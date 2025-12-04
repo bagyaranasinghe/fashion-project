@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic
+pandas
+numpy
+supabase
+rank-bm25
+matplotlib
+tabulate
+implicit
+pytest
+scikit-learn
+scipy
